@@ -33,7 +33,7 @@ const tripData = {
             roomType: '🌊 海景豪華雙床房 (含陽台)',
             breakfast: '🥞 包含每日豐盛自助式早餐',
             image: 'images/resort_cover.png',
-            mapLink: 'https://maps.app.goo.gl/kX31iYmQ4aZ6FhMGA',
+            mapLink: 'https://maps.app.goo.gl/WBvCrD6tHTafCVWd7',
             features: [
                 { text: '巨大戶外泳池', icon: 'fa-water', color: 'blue' },
                 { text: '專屬私人沙灘', icon: 'fa-umbrella-beach', color: 'green' },
