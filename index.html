@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>沖繩之旅 2026 | 完美夏日行程</title>
+    <meta name="description" content="2026 沖繩四天三夜完美行程規劃，涵蓋美麗海水族館、古宇利島、美國村等必訪景點，含航班、住宿、自駕全攻略。">
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+
+        <!-- ===== HERO SECTION ===== -->
+        <header class="hero">
+            <div class="hero-bg">
+                <img src="assets/hero-bg.png" alt="沖繩海景" loading="eager">
+            </div>
+
+            <div class="hero-shapes">
+                <div class="hero-sun"></div>
+                <!-- Wave 1 -->
+                <svg class="hero-wave hero-wave-1" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                    <path fill="rgba(56, 189, 248, 0.5)" d="M0,160L48,176C96,192,192,224,288,213.3C384,203,480,149,576,144C672,139,768,181,864,197.3C960,213,1056,203,1152,186.7C1248,171,1344,149,1392,138.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                </svg>
+                <!-- Wave 2 -->
+                <svg class="hero-wave hero-wave-2" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                    <path fill="rgba(30, 58, 138, 0.6)" d="M0,256L48,229.3C96,203,192,149,288,144C384,139,480,181,576,208C672,235,768,245,864,224C960,203,1056,149,1152,133.3C1248,117,1344,139,1392,149.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                </svg>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-badge">Summer Vacation</div>
+                <h1 class="hero-title">OKINAWA</h1>
+                <p class="hero-date">
+                    <i class="fa-regular fa-calendar-days"></i> 2026.06.10 — 06.13
+                </p>
+
+                <div class="countdown-panel">
+                    <div>
+                        <p class="countdown-label">Time to Departure</p>
+                        <div id="countdown" class="countdown-display">
+                            <span class="countdown-number">—</span>
+                        </div>
+                    </div>
+                    <div class="countdown-icon">
+                        <i class="fa-solid fa-plane-departure"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ===== NAVIGATION TABS ===== -->
+        <main class="main-content">
+            <nav class="nav-tabs no-scrollbar" id="nav-tabs">
+                <button class="tab-btn active" data-tab="overview">
+                    <i class="fa-solid fa-compass"></i> 總覽
+                </button>
+                <button class="tab-btn" data-tab="driving">
+                    <i class="fa-solid fa-car"></i> 自駕
+                </button>
+                <button class="tab-btn" data-tab="packing">🎒 行李</button>
+                <button class="tab-btn" data-tab="day1">Day 1</button>
+                <button class="tab-btn" data-tab="day2">Day 2</button>
+                <button class="tab-btn" data-tab="day3">Day 3</button>
+                <button class="tab-btn" data-tab="day4">Day 4</button>
+            </nav>
+
+            <!-- ===== TAB: Overview ===== -->
+            <section id="overview" class="tab-pane active">
+
+                <!-- Group Info -->
+                <div class="card reveal">
+                    <div class="card-header">
+                        <div class="card-icon card-icon-blue">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h3 class="card-title">分組資訊 (8人)</h3>
+                    </div>
+                    <div class="group-list">
+                        <div class="group-item">
+                            <div class="group-badge group-badge-eva">A</div>
+                            <div>
+                                <div class="group-name">Stan 組 <span class="group-tag group-tag-eva">長榮早班</span></div>
+                                <p class="group-desc">負責南部/美國村探險，提前抵達探路</p>
+                            </div>
+                        </div>
+                        <div class="group-item">
+                            <div class="group-badge group-badge-starlux">B</div>
+                            <div>
+                                <div class="group-name">David 組 <span class="group-tag group-tag-starlux">星宇午班</span></div>
+                                <p class="group-desc">抵達後直達恩納村飯店與 A 車會合</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Travel Tips -->
+                <div id="travel-tips-container"></div>
+
+                <!-- Flights -->
+                <div id="flights-container"></div>
+
+                <!-- Accommodation -->
+                <div id="accommodations-container"></div>
+
+            </section>
+
+            <!-- ===== TAB: Driving ===== -->
+            <section id="driving" class="tab-pane">
+                <div class="day-header reveal">
+                    <div class="day-header-text">
+                        <h2>Driving Guide</h2>
+                        <p>詳細交通與租車資訊</p>
+                    </div>
+                    <div class="day-header-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="50" fill="#F1F5F9"/>
+                            <path d="M25 60L35 40H65L75 60V75H25V60Z" fill="#334155"/>
+                            <circle cx="25" cy="65" r="5" fill="#0F172A"/>
+                            <circle cx="75" cy="65" r="5" fill="#0F172A"/>
+                            <rect x="30" y="55" width="40" height="5" fill="#94A3B8"/>
+                            <path d="M37 42H63L68 53H32L37 42Z" fill="#64748B"/>
+                        </svg>
+                    </div>
+                </div>
+                <div id="car-rental-container"></div>
+            </section>
+
+            <!-- ===== TAB: Packing ===== -->
+            <section id="packing" class="tab-pane">
+                <div class="day-header reveal">
+                    <div class="day-header-text">
+                        <h2>Luggage</h2>
+                        <p>行前打包檢查表</p>
+                    </div>
+                    <div class="day-header-icon" style="font-size: 2.8rem; display:flex; align-items:center; justify-content:center;">
+                        🎒
+                    </div>
+                </div>
+
+                <!-- Packing Progress -->
+                <div class="packing-progress reveal" id="packing-progress">
+                    <div class="progress-text">
+                        <span class="progress-label">🧳 打包進度</span>
+                        <span class="progress-count" id="progress-count">0 / 0</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+
+                <!-- 證件與金融 -->
+                <div class="packing-section emerald reveal">
+                    <div class="packing-header">
+                        <div class="packing-icon emerald"><i class="fa-solid fa-id-card"></i></div>
+                        <h3 class="packing-title">🪪 證件與金融</h3>
+                    </div>
+                    <ul class="packing-list" data-category="documents">
+                        <li class="packing-item"><input type="checkbox" data-id="passport"> 護照正本 (確認效期至少6個月)</li>
+                        <li class="packing-item"><input type="checkbox" data-id="tw-license"> 台灣駕照正本 (自駕必備)</li>
+                        <li class="packing-item"><input type="checkbox" data-id="jp-license"> 駕照日文譯本 (自駕必備)</li>
+                        <li class="packing-item"><input type="checkbox" data-id="vjw"> Visit Japan Web (QR Code截圖)</li>
+                        <li class="packing-item"><input type="checkbox" data-id="yen"> 日幣現金 (建議備妥部分零錢)</li>
+                        <li class="packing-item"><input type="checkbox" data-id="credit-card"> 信用卡 (推薦 JCB/Visa)</li>
+                    </ul>
+                </div>
+
+                <!-- 衣物與防曬 -->
+                <div class="packing-section blue reveal">
+                    <div class="packing-header">
+                        <div class="packing-icon blue"><i class="fa-solid fa-shirt"></i></div>
+                        <h3 class="packing-title">👕 衣物與防曬</h3>
+                    </div>
+                    <ul class="packing-list" data-category="clothing">
+                        <li class="packing-item"><input type="checkbox" data-id="clothes"> 夏季短袖衣物、好走的鞋</li>
+                        <li class="packing-item"><input type="checkbox" data-id="jacket"> 輕薄防風防曬外套</li>
+                        <li class="packing-item"><input type="checkbox" data-id="swim"> 泳衣、泳帽、防滑拖鞋</li>
+                        <li class="packing-item"><input type="checkbox" data-id="sunglasses"> 墨鏡、遮陽帽</li>
+                        <li class="packing-item"><input type="checkbox" data-id="sunscreen"> 高係數海洋友善防曬乳</li>
+                    </ul>
+                </div>
+
+                <!-- 電子與隨身物品 -->
+                <div class="packing-section amber reveal">
+                    <div class="packing-header">
+                        <div class="packing-icon amber"><i class="fa-solid fa-bolt"></i></div>
+                        <h3 class="packing-title">🔌 電子與隨身物品</h3>
+                    </div>
+                    <ul class="packing-list" data-category="electronics">
+                        <li class="packing-item"><input type="checkbox" data-id="phone"> 手機與充電線</li>
+                        <li class="packing-item"><input type="checkbox" data-id="powerbank"> 行動電源 <span class="highlight">(不可託運，須隨身)</span></li>
+                        <li class="packing-item"><input type="checkbox" data-id="camera"> 相機與備用電池</li>
+                        <li class="packing-item"><input type="checkbox" data-id="medicine"> 個人常備藥品 (暈車藥、腸胃藥等)</li>
+                        <li class="packing-item"><input type="checkbox" data-id="umbrella"> 輕便雨傘 / 雨衣</li>
+                    </ul>
+                    <div class="packing-note amber">
+                        💡 日本電壓為 100V (雙平腳插座)，與台灣插頭通用，多數不需轉接頭。
+                    </div>
+                </div>
+
+                <!-- 海關注意 -->
+                <div class="packing-section rose reveal">
+                    <div class="packing-header">
+                        <div class="packing-icon rose"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3 class="packing-title">⚠️ 海關與託運提醒</h3>
+                    </div>
+                    <div class="customs-warning">
+                        <i class="fa-solid fa-ban ban-icon"></i>
+                        <span>嚴禁攜帶肉類製品 (包含泡麵裡的肉塊、肉乾等)。</span>
+                    </div>
+                    <div class="customs-warning">
+                        <i class="fa-solid fa-ban ban-icon"></i>
+                        <span>嚴禁攜帶新鮮水果與動植物產品入境日本。</span>
+                    </div>
+                    <div class="customs-warning">
+                        <i class="fa-solid fa-circle-info info-icon"></i>
+                        <span>液體、噴霧類化妝品若超過 100ml，必須放在大行李箱中託運，不可隨身帶上飛機。</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== TAB: Day 1 ===== -->
+            <section id="day1" class="tab-pane">
+                <div class="day-header reveal">
+                    <div class="day-header-text">
+                        <h2>Day 1</h2>
+                        <p>2026/06/10 (週三) · 抵達與會合</p>
+                    </div>
+                    <div class="day-header-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="50" fill="#E0F2FE"/>
+                            <path d="M70 45C70 42.2386 67.7614 40 65 40H35C32.2386 40 30 42.2386 30 45C30 47.7614 32.2386 50 35 50H65C67.7614 50 70 47.7614 70 45Z" fill="#bae6fd"/>
+                            <path d="M25 65C25 62.2386 27.2386 60 30 60H75C77.7614 60 80 62.2386 80 65C80 67.7614 77.7614 70 75 70H30C27.2386 70 25 67.7614 25 65Z" fill="#bae6fd"/>
+                            <path d="M85.3402 38.6479L70.1601 44.593L53.7999 26.6579C52.7099 25.4626 50.8123 25.4746 49.7364 26.683L45.4727 31.4721L58.5529 49.1416L39.7344 56.5126L28.188 48.0645C27.284 47.403 25.9922 47.5367 25.2443 48.3768L22.2514 51.7388C21.464 52.6234 21.6841 54.0205 22.7029 54.6044L34.1818 61.1824L29.6206 66.3056C28.2536 67.8413 28.7909 70.3015 30.6865 71.1874L35.2504 73.3204C37.043 74.1581 39.186 73.619 40.3804 72.0305L48.2435 61.5768L78.6015 49.6846C81.8741 48.4026 83.5658 44.6322 82.3813 41.2588L81.7619 39.4952C81.1849 37.8522 79.1678 37.1643 77.6749 38.1065L85.3402 38.6479Z" fill="#3B82F6"/>
+                        </svg>
+                    </div>
+                </div>
+                <div id="itinerary-day1" class="timeline-container"></div>
+            </section>
+
+            <!-- ===== TAB: Day 2 ===== -->
+            <section id="day2" class="tab-pane">
+                <div class="day-header reveal">
+                    <div class="day-header-text">
+                        <h2>Day 2</h2>
+                        <p>2026/06/11 (週四) · 探索北部</p>
+                    </div>
+                    <div class="day-header-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="50" fill="#E0E7FF"/>
+                            <path d="M85 50C85 50 75 35 50 35C25 35 15 50 15 50C15 50 25 65 50 65C75 65 85 50 85 50Z" fill="#4F46E5"/>
+                            <path d="M15 50L5 40L10 50L5 60L15 50Z" fill="#4338CA"/>
+                            <path d="M45 35L55 20L60 35H45Z" fill="#4338CA"/>
+                            <path d="M50 65L40 75L55 65H50Z" fill="#4338CA"/>
+                            <circle cx="70" cy="45" r="2" fill="#FFFFFF"/>
+                            <circle cx="40" cy="45" r="1.5" fill="#C7D2FE"/><circle cx="50" cy="42" r="1.5" fill="#C7D2FE"/>
+                            <circle cx="60" cy="46" r="1.5" fill="#C7D2FE"/><circle cx="30" cy="48" r="1.5" fill="#C7D2FE"/>
+                            <circle cx="45" cy="55" r="1.5" fill="#C7D2FE"/><circle cx="55" cy="52" r="1.5" fill="#C7D2FE"/>
+                            <circle cx="35" cy="53" r="1.5" fill="#C7D2FE"/>
+                        </svg>
+                    </div>
+                </div>
+                <div id="itinerary-day2" class="timeline-container"></div>
+            </section>
+
+            <!-- ===== TAB: Day 3 ===== -->
+            <section id="day3" class="tab-pane">
+                <div class="day-header reveal">
+                    <div class="day-header-text">
+                        <h2>Day 3</h2>
+                        <p>2026/06/12 (週五) · 青之洞窟潛水</p>
+                    </div>
+                    <div class="day-header-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="50" fill="#CCFBF1"/>
+                            <circle cx="70" cy="30" r="14" fill="#FBBF24"/>
+                            <path d="M20 70C20 70 30 60 50 60C70 60 80 70 80 70V80H20V70Z" fill="#14B8A6"/>
+                            <path d="M40 45L45 70" stroke="#0F766E" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M25 45C25 45 35 30 55 30C55 30 65 40 60 50C55 60 30 60 25 45Z" fill="#0D9488"/>
+                            <path d="M35 35L45 45" stroke="#CCFBF1" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div id="itinerary-day3" class="timeline-container"></div>
+            </section>
+
+            <!-- ===== TAB: Day 4 ===== -->
+            <section id="day4" class="tab-pane">
+                <div class="day-header reveal">
+                    <div class="day-header-text">
+                        <h2>Day 4</h2>
+                        <p>2026/06/13 (週六) · 滿載而歸</p>
+                    </div>
+                    <div class="day-header-icon">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="50" fill="#FFEDD5"/>
+                            <path d="M25 45L30 80H70L75 45H25Z" fill="#F97316"/>
+                            <path d="M35 45V35C35 26.7157 41.7157 20 50 20C58.2843 20 65 26.7157 65 35V45" stroke="#EA580C" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M35 45L40 70H60L65 45H35Z" fill="#FB923C"/>
+                            <circle cx="50" cy="60" r="8" fill="#FFF7ED"/>
+                        </svg>
+                    </div>
+                </div>
+                <div id="itinerary-day4" class="timeline-container"></div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
